@@ -78,3 +78,9 @@ desktop.ini
 
 # Logs
 *.log
+
+# Data files
+data/
+*.npy
+*.bin
+*.ndjson

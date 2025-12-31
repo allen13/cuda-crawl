@@ -2,6 +2,8 @@
 
 #include <cuda_runtime.h>
 #include <cstddef>
+#include <cstdio>
+#include <cstdlib>
 
 namespace cuda_crawl {
 

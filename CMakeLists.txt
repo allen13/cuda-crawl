@@ -31,6 +31,11 @@ add_library(cuda_crawl_lib
 
 target_include_directories(cuda_crawl_lib PUBLIC
     ${CMAKE_SOURCE_DIR}/include
+    ${CUDAToolkit_INCLUDE_DIRS}
+)
+
+target_link_libraries(cuda_crawl_lib PUBLIC
+    CUDA::cudart
 )
 
 set_target_properties(cuda_crawl_lib PROPERTIES
